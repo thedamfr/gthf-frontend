@@ -2,13 +2,13 @@
   "publication": {
     "component": "frontend",
     "repository": "thedamfr/gthf-frontend",
-    "revision": "05aeed1823cfc6b6c1788299fc6f6502b8635561",
-    "runId": 39762921354,
+    "revision": "0e30f08cdc1c9c0223e5f6047e11cdd0b1888f63",
+    "runId": 50368364326,
     "runAttempt": 2
   },
-  "owner": "github-frontend-39762921354",
-  "startedAt": "2026-10-22T10:28:43.922Z",
-  "deployerRevision": "05aeed1823cfc6b6c1788299fc6f6502b8635561",
+  "owner": "github-frontend-50368364326",
+  "startedAt": "2026-12-18T19:13:32.516Z",
+  "deployerRevision": "0e30f08cdc1c9c0223e5f6047e11cdd0b1888f63",
   "plan": {
     "build": true,
     "infrastructure": false,
@@ -16,11 +16,11 @@
   },
   "components": {
     "frontend": {
-      "image": "ghcr.io/thedamfr/gthf-frontend@sha256:41b0d45895c87f5a8d1f208747a6dd57fa35884596539e5de960d0c6d18f8e03",
-      "revision": "05aeed1823cfc6b6c1788299fc6f6502b8635561",
-      "processedRevision": "05aeed1823cfc6b6c1788299fc6f6502b8635561",
+      "image": "ghcr.io/thedamfr/gthf-frontend@sha256:844419bdfc06d1258ac7dcad7f2252bda5bcc185580b8e35ead54d945f0eee26",
+      "revision": "0e30f08cdc1c9c0223e5f6047e11cdd0b1888f63",
+      "processedRevision": "0e30f08cdc1c9c0223e5f6047e11cdd0b1888f63",
       "fingerprints": {
-        "runtime": "f98ad7b6ac7c0278c7fc058509a10e5ef2806a488d491bb17ecb35f25cd871f3",
+        "runtime": "07767fb1987d111f64ee53649d7e63066249f72507f339b9ad017b21bf4f1734",
         "infrastructure": "471377c5cc4d3582ceba659f7a26393d36b5f0aab8bc1e8aab5b2c1ef61d12a0",
         "postgres": "35c6e794c59fc06de36dc23df38899d83473a57d3f0e18bdeb749b200d0e744a"
       }
